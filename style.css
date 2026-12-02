@@ -950,3 +950,14 @@ form button:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+/* FIX: Ensure portfolio content remains visible */
+section,
+section * {
+    visibility: visible;
+    opacity: 1;
+}
+
+[data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}
