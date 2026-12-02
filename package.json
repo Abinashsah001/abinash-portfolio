@@ -1,0 +1,28 @@
+
+{
+  "name": "protofolio",
+  "version": "1.0.0",
+  "description": "Abinash Kumar Sah - Personal Portfolio Website",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abinashsah001/Portfolio-website-of-Abinash.git"
+  },
+  "keywords": [
+    "Abinash Kumar Sah",
+    "portfolio",
+    "web developer",
+    "computer science student"
+  ],
+  "author": "Abinash Kumar Sah",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

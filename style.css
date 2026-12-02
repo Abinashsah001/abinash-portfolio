@@ -1,0 +1,952 @@
+
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #081b29;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 27, 41, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1000;
+    transition: 0.3s ease;
+}
+
+.logo h2 {
+    color: #00abf0;
+    font-size: 30px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #00abf0;
+}
+
+nav a.active {
+    font-weight: 700;
+}
+
+
+/* THREE-DOT MENU */
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 2px solid #00abf0;
+    border-radius: 50%;
+    background: transparent;
+    color: #00abf0;
+    font-size: 22px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: #00abf0;
+    color: #081b29;
+    box-shadow: 0 0 15px #00abf0;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 130px 8% 70px;
+    gap: 60px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 650px;
+}
+
+.hero-text h3 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.hero-text h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-text h2 {
+    font-size: 30px;
+    color: #00abf0;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #d6d6d6;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background: #00abf0;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.4s ease;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #00abf0;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #00abf0;
+    animation: float 4s ease-in-out infinite;
+    box-shadow: 0 0 25px rgba(0, 171, 240, 0.5);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================================
+   GENERAL SECTIONS
+========================================================= */
+
+section {
+    padding: 100px 8%;
+    scroll-margin-top: 90px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #00abf0;
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 171, 240, 0.4);
+}
+
+.about-text {
+    max-width: 700px;
+}
+
+.about-text h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #dddddd;
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   SKILLS
+========================================================= */
+
+.skill-box {
+    max-width: 750px;
+    margin: auto;
+}
+
+.skill-box p {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0 8px;
+    font-weight: 600;
+}
+
+.progress {
+    width: 100%;
+    height: 14px;
+    background: #16364d;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #00abf0, #00e5ff);
+    transition: width 2s ease-in-out;
+}
+
+.skills-category {
+    background: #112e42;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 25px auto;
+    max-width: 900px;
+    transition: 0.4s ease;
+    border: 1px solid rgba(0, 171, 240, 0.15);
+}
+
+.skills-category:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(0, 171, 240, 0.25);
+}
+
+.skills-category h3 {
+    color: #00abf0;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    display: inline-block;
+    padding: 9px 18px;
+    background: #081b29;
+    color: #ffffff;
+    border: 1px solid #00abf0;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.skills-list span:hover {
+    background: #00abf0;
+    color: #081b29;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   EDUCATION
+========================================================= */
+
+.education-card {
+    background: #112e42;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 25px auto;
+    max-width: 900px;
+    transition: 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #00abf0;
+}
+
+.education-card h3 {
+    color: #00abf0;
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+
+/* =========================================================
+   PROJECTS
+========================================================= */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project {
+    background: #112e42;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.4s ease;
+    border: 1px solid transparent;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #00abf0;
+    border-color: #00abf0;
+}
+
+.project h3 {
+    color: #00abf0;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service {
+    background: #112e42;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.4s ease;
+}
+
+.service:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00abf0;
+}
+
+.service h3 {
+    color: #00abf0;
+}
+
+
+/* =========================================================
+   ACHIEVEMENTS
+========================================================= */
+
+#Achievements ul {
+    max-width: 800px;
+    margin: auto;
+    list-style: none;
+}
+
+#Achievements li {
+    background: #112e42;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #00abf0;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+#Achievements li:hover {
+    transform: translateX(8px);
+    box-shadow: 0 0 15px rgba(0, 171, 240, 0.4);
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+form {
+    max-width: 700px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: 1px solid transparent;
+    outline: none;
+    border-radius: 10px;
+    background: #112e42;
+    color: #ffffff;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #00abf0;
+    box-shadow: 0 0 10px rgba(0, 171, 240, 0.25);
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #aeb9c2;
+}
+
+form textarea {
+    height: 170px;
+    resize: vertical;
+}
+
+form button {
+    padding: 15px 40px;
+    background: #00abf0;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00abf0;
+}
+
+form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   SCROLL TO TOP
+========================================================= */
+
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #00abf0;
+    color: #ffffff;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s ease;
+}
+
+#topBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00abf0;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #112e42;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    color: #00abf0;
+    font-size: 25px;
+}
+
+footer p {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #dddddd;
+}
+
+
+/* =========================================================
+   SOCIAL ICONS
+========================================================= */
+
+.social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.social a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #00abf0;
+    border-radius: 50%;
+    color: #00abf0;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.social a:hover {
+    background: #00abf0;
+    color: #081b29;
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #00abf0;
+}
+
+
+/* =========================================================
+   FIRE CURSOR
+========================================================= */
+
+#fire-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 99999;
+}
+
+.fire {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #ffffff 0%,
+        #ffd54f 20%,
+        #ff9800 45%,
+        #ff5722 70%,
+        rgba(255, 87, 34, 0) 100%
+    );
+    box-shadow: 0 0 10px #ff9800, 0 0 20px #ff5722, 0 0 35px red;
+    pointer-events: none;
+}
+
+[data-aos] {
+    overflow: visible;
+}
+
+
+/* =========================================================
+   KEYBOARD ACCESSIBILITY
+========================================================= */
+
+:focus-visible {
+    outline: 3px solid #00e5ff;
+    outline-offset: 4px;
+}
+
+nav a:focus-visible,
+.menu-toggle:focus-visible,
+.btn:focus-visible,
+.social a:focus-visible,
+form button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .hero-image img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION AND LAYOUT
+========================================================= */
+
+@media (max-width: 768px) {
+    header {
+        padding: 12px 5%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    nav {
+        position: absolute;
+        top: 70px;
+        right: 5%;
+        width: min(220px, 90vw);
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        flex-wrap: nowrap;
+        padding: 15px;
+        background: rgba(8, 27, 41, 0.98);
+        border: 1px solid #00abf0;
+        border-radius: 15px;
+        box-shadow: 0 0 25px rgba(0, 171, 240, 0.35);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        width: 100%;
+        margin: 0;
+        padding: 12px 15px;
+        border-radius: 8px;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    nav a:hover,
+    nav a.active {
+        background: rgba(0, 171, 240, 0.15);
+        color: #00abf0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 130px 5% 70px;
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h3 {
+        font-size: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .hero-text h2 {
+        font-size: 25px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 80px 5%;
+    }
+
+    section h2 {
+        font-size: 32px;
+        margin-bottom: 35px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-image img {
+        width: 250px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-text h3 {
+        font-size: 24px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .skill-box {
+        width: 100%;
+    }
+
+    .skills-category {
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    .skills-category h3 {
+        font-size: 20px;
+    }
+
+    .skills-list {
+        gap: 8px;
+    }
+
+    .skills-list span {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+    .projects,
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project,
+    .service {
+        padding: 25px;
+    }
+
+    #Achievements li {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    form input,
+    form textarea {
+        font-size: 14px;
+        padding: 13px;
+    }
+
+    form textarea {
+        height: 140px;
+    }
+
+    form button {
+        width: 100%;
+        padding: 13px 20px;
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 35px 15px;
+    }
+
+    footer h3 {
+        font-size: 22px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+
+    .social {
+        gap: 15px;
+    }
+
+    .social a {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    #topBtn {
+        width: 45px;
+        height: 45px;
+        right: 18px;
+        bottom: 18px;
+    }
+
+    #fire-container {
+        display: none;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+    .logo h2 {
+        font-size: 21px;
+    }
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .hero-image img {
+        width: 190px;
+        height: 190px;
+    }
+
+    section {
+        padding: 70px 4%;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+
+    .about-image img {
+        width: 200px;
+    }
+
+    .skills-category {
+        padding: 18px;
+    }
+
+    .skills-list span {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .project,
+    .service,
+    .education-card {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

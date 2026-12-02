@@ -1,0 +1,9 @@
+# Public pages may be crawled by search engines.
+User-agent: *
+Allow: /
+
+# Allow ChatGPT Search discovery.
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://abinashkumarsah.com.np/sitemap.xml
